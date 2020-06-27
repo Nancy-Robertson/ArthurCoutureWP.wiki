@@ -3,6 +3,7 @@
 Il faut un Identifiant et un Mot de passe pour accéder au site.
 
 # Première visite
+## Compte dédié
 Si c'est votre première visite, SVP utiliser le lien *Inscription* 
 
 ![image](https://user-images.githubusercontent.com/29583050/85923414-caf66680-b858-11ea-9be2-00c4100d1389.png)
@@ -13,6 +14,8 @@ qui vous mènera vers cette autre page:
 
 * Choisissez un Identifiant, c'est le nom que les autres membres du site verront quand vous publiez, entrez-le dans la case _Identifiant_
 * Entrez votre adresse courriel dans la case _Adresse de messagerie_.  Vous recevrez un message à cette adresse pour confirmer sa validité.
+
+## Compte Facebook
 
 ## Approbation requise
 ![image](https://user-images.githubusercontent.com/29583050/85926968-ea00f280-b870-11ea-9f4e-507c4965d96e.png)
