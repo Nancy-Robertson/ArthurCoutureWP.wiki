@@ -14,6 +14,9 @@ qui vous mènera vers cette autre page:
 * Choisissez un Identifiant, c'est le nom que les autres membres du site verront quand vous publiez, entrez-le dans la case _Identifiant_
 * Entrez votre adresse courriel dans la case _Adresse de messagerie_.  Vous recevrez un message à cette adresse pour confirmer sa validité.
 
+## Approbation requise
+![image](https://user-images.githubusercontent.com/29583050/85926968-ea00f280-b870-11ea-9f4e-507c4965d96e.png)
+
 # Visites suivantes
 Lors de vos visites suivantes, entrez votre Identifiant et votre Mot de passe dans a page de login qui ressemble à ceci:
 ![image](https://user-images.githubusercontent.com/29583050/85923410-bc0fb400-b858-11ea-897c-b2110d81f981.png)
