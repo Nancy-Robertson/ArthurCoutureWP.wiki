@@ -10,11 +10,13 @@ Si c'est votre première visite, SVP utiliser le lien *Inscription*
 
 qui vous mènera vers cette autre page:
 
-![image](https://user-images.githubusercontent.com/29583050/85935330-82bd5f80-b8bd-11ea-9050-08e31d74df8e.png)
+![image](https://user-images.githubusercontent.com/29583050/85935456-fa3fbe80-b8be-11ea-9efe-0dc95b1d5f2f.png)
+
 
 * Choisissez un Identifiant, c'est le nom que les autres membres du site verront quand vous publiez, entrez-le dans la case _Identifiant_
 * Entrez votre adresse courriel dans la case _Adresse de messagerie_.  Vous recevrez un message à cette adresse pour confirmer sa validité.
 * Appuyez sur le bouton _Inscription_
+
 ## Compte Facebook
 
 ## Approbation requise
