@@ -1,1 +1,1 @@
-[arthurcouture.ca/wp/](https://arthurcouture.ca/wp/)
+[arthurcouture.ca](https://arthurcouture.ca)
