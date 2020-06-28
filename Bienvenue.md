@@ -15,7 +15,11 @@ qui vous mènera vers cette autre page:
 
 * Choisissez un Identifiant, c'est le nom que les autres membres du site verront quand vous publiez, entrez-le dans la case _Identifiant_
 * Entrez votre adresse courriel dans la case _Adresse de messagerie_.  Vous recevrez un message à cette adresse pour confirmer sa validité.
+* Entrez votre _Nom_
+* Entrez votre _Date de Naissance_ (format : YYYY-MM-DD) ou avec le calendrier intégré
 * Appuyez sur le bouton _Inscription_
+
+![image](https://user-images.githubusercontent.com/29583050/85935493-86ea7c80-b8bf-11ea-9f30-5b9ce7134954.png)
 
 ## Compte Facebook
 
