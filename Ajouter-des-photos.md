@@ -13,3 +13,6 @@ Quand le menu ouvre, choisir _Fichier média_
 * Appuyer sur le bouton _Sélectionnez des fichiers_
 * Choisir les fichiers à télécharger et appuyer sur le buton _Open_
 ![image](https://user-images.githubusercontent.com/29583050/85957650-16923880-b95d-11ea-89b9-579708e890d7.png)
+
+## Ajouter de l'Information à propos des photos
+Une fois la photo complètement téléchargée, utiliser le lien _Modifier_ pour ouvrir la page de la photo et ajouter une description
