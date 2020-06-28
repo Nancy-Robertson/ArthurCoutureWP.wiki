@@ -38,7 +38,8 @@ Facebook demandera votre permission pour transmettre votre nom, photo et adresse
 
 Avec le bouton _Modifier ça_ vous pouvez, si vous le désirez désactiver la transmission de votre adresse de courriel.
 
-![image](https://user-images.githubusercontent.com/29583050/85935766-3d4f6100-b8c2-11ea-908b-93c4758bb283.png)
+![image](https://user-images.githubusercontent.com/29583050/85935828-ba7ad600-b8c2-11ea-8541-80b872243f42.png)
+
 
 * Appuyez sur le bouton _Continuer en tant que ..._
 
