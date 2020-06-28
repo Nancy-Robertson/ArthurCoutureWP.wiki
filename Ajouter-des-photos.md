@@ -1,4 +1,9 @@
+Dans la barre d'administration, appuyer sur le symbole _+ Créer_
 ![image](https://user-images.githubusercontent.com/29583050/85957395-18f39300-b95b-11ea-9004-7cbb6eaa0a24.png)
 
+Quand le menu ouvre, choisir _Fichier média_
 ![image](https://user-images.githubusercontent.com/29583050/85957479-a7681480-b95b-11ea-8662-0ba00c501284.png)
 
+À partir d'un folder de l'ordinateur, dragger les photos voulues et les déposer dans la page
+![image](https://user-images.githubusercontent.com/29583050/85957509-e5fdcf00-b95b-11ea-9ab3-e72fa1d2b20f.png)
+![image](https://user-images.githubusercontent.com/29583050/85957525-0e85c900-b95c-11ea-917d-e1e44aa5db04.png)
