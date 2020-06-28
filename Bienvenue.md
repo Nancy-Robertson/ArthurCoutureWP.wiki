@@ -6,7 +6,7 @@ Il faut un Identifiant et un Mot de passe pour accéder au site.
 ## Compte dédié
 Si c'est votre première visite, SVP utiliser le lien *Inscription* 
 
-![image](https://user-images.githubusercontent.com/29583050/85935052-e8a7e800-b8b9-11ea-814d-42760a0f8d23.png)
+![image](https://user-images.githubusercontent.com/29583050/85935476-3f63f080-b8bf-11ea-858f-e008a5a80b72.png)
 
 qui vous mènera vers cette autre page:
 
