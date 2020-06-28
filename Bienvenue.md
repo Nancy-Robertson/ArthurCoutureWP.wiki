@@ -10,7 +10,7 @@ Si c'est votre première visite, SVP utiliser le lien *Inscription*
 
 qui vous mènera vers cette autre page:
 
-![image](https://user-images.githubusercontent.com/29583050/85923433-0729c700-b859-11ea-87db-152ae44024ff.png)
+![image](https://user-images.githubusercontent.com/29583050/85935330-82bd5f80-b8bd-11ea-9050-08e31d74df8e.png)
 
 * Choisissez un Identifiant, c'est le nom que les autres membres du site verront quand vous publiez, entrez-le dans la case _Identifiant_
 * Entrez votre adresse courriel dans la case _Adresse de messagerie_.  Vous recevrez un message à cette adresse pour confirmer sa validité.
