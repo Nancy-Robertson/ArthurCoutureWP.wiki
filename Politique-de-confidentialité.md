@@ -1,1 +1,1 @@
-Nous ne receuillons pas votre information
+[https://arthurcouture.ca/wp/politique-de-confidentialite/](https://arthurcouture.ca/wp/politique-de-confidentialite/)
