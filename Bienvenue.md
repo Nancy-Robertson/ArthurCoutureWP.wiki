@@ -14,7 +14,7 @@ qui vous mènera vers cette autre page:
 
 * Choisissez un Identifiant, c'est le nom que les autres membres du site verront quand vous publiez, entrez-le dans la case _Identifiant_
 * Entrez votre adresse courriel dans la case _Adresse de messagerie_.  Vous recevrez un message à cette adresse pour confirmer sa validité.
-
+* Appuyez sur le bouton _Inscription_
 ## Compte Facebook
 
 ## Approbation requise
