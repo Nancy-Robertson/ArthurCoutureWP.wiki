@@ -21,7 +21,22 @@ qui vous mènera vers cette autre page:
 
 ![image](https://user-images.githubusercontent.com/29583050/85935493-86ea7c80-b8bf-11ea-9f30-5b9ce7134954.png)
 
+Quand l'administrateur aura approuvé votre inscription, vous recevrez un courriel de confirmation et aurez accès au site.
+
 ## Compte Facebook
+Si vous le désirez, vous pouvez utiliser votre compte Facebook au lieu de créer un nouveau mot de passe popur ce site.
+
+* Applyez sur le bouton _Utiliser compte **Facebook**_
+* Dans le dialogue de Facebook, entrez votre identifiant et mot de passe Facebook
+* Appuyez sur le bouton Login
+
+![image](https://user-images.githubusercontent.com/29583050/85935662-602d4580-b8c1-11ea-9de8-a96c703203ee.png)
+
+![image](https://user-images.githubusercontent.com/29583050/85935723-ddf15100-b8c1-11ea-9d58-bda8456ee6e5.png)
+Facebook demandera votre permission pour transmettre votre nom, photo et adresse de couriel
+* Appuyez sur le bouton _Continuer en tans que ..._
+
+![image](https://user-images.githubusercontent.com/29583050/85935731-f19cb780-b8c1-11ea-93a4-57bb04a91c69.png)
 
 ## Approbation requise
 ![image](https://user-images.githubusercontent.com/29583050/85926968-ea00f280-b870-11ea-9f4e-507c4965d96e.png)
