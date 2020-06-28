@@ -33,8 +33,14 @@ Si vous le désirez, vous pouvez utiliser votre compte Facebook au lieu de crée
 ![image](https://user-images.githubusercontent.com/29583050/85935662-602d4580-b8c1-11ea-9de8-a96c703203ee.png)
 
 ![image](https://user-images.githubusercontent.com/29583050/85935723-ddf15100-b8c1-11ea-9d58-bda8456ee6e5.png)
+
 Facebook demandera votre permission pour transmettre votre nom, photo et adresse de couriel
-* Appuyez sur le bouton _Continuer en tans que ..._
+
+Avec le bouton _Modifier ça_ vous pouvez, si vous le désirez désactiver la transmission de votre adresse de courriel.
+
+![image](https://user-images.githubusercontent.com/29583050/85935766-3d4f6100-b8c2-11ea-908b-93c4758bb283.png)
+
+* Appuyez sur le bouton _Continuer en tant que ..._
 
 ![image](https://user-images.githubusercontent.com/29583050/85935731-f19cb780-b8c1-11ea-93a4-57bb04a91c69.png)
 
