@@ -51,6 +51,8 @@ Avec le bouton _Modifier ça_ vous pouvez, si vous le désirez désactiver la tr
 
 # Visites suivantes
 Lors de vos visites suivantes, entrez votre Identifiant et votre Mot de passe dans a page de login qui ressemble à ceci:
-![image](https://user-images.githubusercontent.com/29583050/85923410-bc0fb400-b858-11ea-897c-b2110d81f981.png)
+![image](https://user-images.githubusercontent.com/29583050/85936492-645d6100-b8c9-11ea-8692-72dfa3bf91bf.png)
 
+## OU
+Appuyez sur le bouton _Utiliser compte **Facebook**_
 
