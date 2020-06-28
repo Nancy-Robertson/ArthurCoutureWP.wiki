@@ -34,7 +34,6 @@ Si vous le désirez, vous pouvez utiliser votre compte Facebook au lieu de crée
 
 ![image](https://user-images.githubusercontent.com/29583050/85935854-0c236080-b8c3-11ea-87b3-43cf05e60f74.png)
 
-![image](https://user-images.githubusercontent.com/29583050/85935723-ddf15100-b8c1-11ea-9d58-bda8456ee6e5.png)
 
 Facebook demandera votre permission pour transmettre votre nom, photo et adresse de couriel
 
