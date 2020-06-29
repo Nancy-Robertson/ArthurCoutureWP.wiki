@@ -24,7 +24,7 @@ qui vous mènera vers cette autre page:
 Quand l'administrateur aura approuvé votre inscription, vous recevrez un courriel de confirmation et aurez accès au site.
 
 ## Compte Facebook
-Si vous le désirez, vous pouvez utiliser votre compte Facebook au lieu de créer un nouveau mot de passe popur ce site.
+Si vous le désirez, vous pouvez utiliser votre compte Facebook au lieu de créer un nouveau mot de passe pour ce site.
 
 * Applyez sur le bouton _Utiliser compte **Facebook**_
 * Dans le dialogue de Facebook, entrez votre identifiant et mot de passe Facebook
