@@ -13,11 +13,20 @@ Sélectionner Couture pour que le nouveau membre apparaisse dans l'arbre
 # Publier
 Utiliser le bouton _Publier_ pour ajouter le membre, dans le cas d'un membre déjà existant le bouton se nomme _Mettre à jour_.
 
-
 ![image](https://user-images.githubusercontent.com/29583050/88169036-5e695000-cbe9-11ea-8551-387df3db0b6b.png)
 
-# Exemple
+# Photo
+Pour ajouter une photo de la personne dans l'arbre, utiliser le lien _Définir l’image mise en avant_
+On peut alors télécharger une nouvelle photo ou en choisir une qui est déjà dans la bibliothèque de médias.
+
+![image](https://user-images.githubusercontent.com/29583050/88171447-54495080-cbed-11ea-9572-9a8872fed130.png)
+![image](https://user-images.githubusercontent.com/29583050/88171631-aee2ac80-cbed-11ea-83e3-64582529d75c.png)
+
+
+# Exemples
 ![image](https://user-images.githubusercontent.com/29583050/88169725-6f669100-cbea-11ea-8b91-66b81bab2baa.png)
+
+![image](https://user-images.githubusercontent.com/29583050/88171242-fcaae500-cbec-11ea-959a-ad7818706fff.png)
 
 # Problèmes
 ### Arbre minuscule
