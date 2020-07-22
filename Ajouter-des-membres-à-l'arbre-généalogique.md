@@ -1,12 +1,18 @@
 Pour ajouter des membres à l'arbre généalogique, choisir _Membre_ dans le menu _+ Créer_ 
 ![image](https://user-images.githubusercontent.com/29583050/88168878-15b19700-cbe9-11ea-9622-89daf15151e5.png)
 
-Les 2 champs requis sont le Nom et la date de naissance, on peux toujours revenir aux autres plus tard.
+# Champs requis
+Les 2 champs requis sont le Nom (tout en haut de la page) et la date de _Naissance_, on peux toujours revenir aux autres champs plus tard.
 
 Les champs pour _Mère_, _Père_ et _Conjoint_ offrent des menus déroulants, il faut donc que la personne ait déjà été ajoutée à l'arbre pour y être présente.
 
+
 # Groupes familiaux:
 Sélectionner Couture pour que le nouveau membre apparaisse dans l'arbre
+
+# Publier
+Utiliser le bouton _Publier_ pour ajouter le membre, dans le cas d'un membre déjà existant le bouton se nomme _Mettre à jour_.
+
 
 ![image](https://user-images.githubusercontent.com/29583050/88169036-5e695000-cbe9-11ea-8551-387df3db0b6b.png)
 
