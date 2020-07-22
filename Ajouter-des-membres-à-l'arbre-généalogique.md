@@ -39,3 +39,6 @@ Quand l'arbre rétrécit à seulement quelques membres, c'est généralement qu'
 
 ### Membre manquand dans l'arbre
 Vérifier qu'il fait partie du groupe familial *Couture*
+
+### Date de mariage?
+Je n'ai pas trouvé le champs pour ajouter la date des mariages.  J'ai demandé aux gens qui font le plugin et ils m'ont dit que ça y était avant, ils vont essayer de le réparer.
