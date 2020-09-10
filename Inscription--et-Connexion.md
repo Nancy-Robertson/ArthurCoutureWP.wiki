@@ -1,4 +1,4 @@
-# Adresse du site: [https://arthurcouture.ca](https://arthurcouture.ca)
+# Adresse du site: [https://arthurcouture.ca/wp](https://arthurcouture.ca/wp)
 
 Il faut un Identifiant et un Mot de passe pour accéder au site.
 
