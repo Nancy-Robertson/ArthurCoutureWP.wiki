@@ -7,3 +7,6 @@
   * pwg-image - display a single image: [pwg-image site="http://..." id="IMAGE_ID"]
   * pwg-category - display any number of images from a category: [pwg-category site="http://..." id="CATEGORY_ID" images="NUMBER_OF_IMAGES_TO_DISPLAY" page="PAGE_INDEX"]
   * pwg-gallery - display Piwigo categories as inline galleries: [pwg-gallery site="http://..." id="CATEGORY_ID" images="NUMBER_OF_IMAGES_TO_DISPLAY" page="PAGE_INDEX" height="GALLERY_HEIGHT"]
+
+# TO TRY
+* Use piwigo press extension in wordpress and add shortcode with credentials (https://piwigo.org/forum/viewtopic.php?id=21335)
