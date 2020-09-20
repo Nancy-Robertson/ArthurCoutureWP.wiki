@@ -10,3 +10,4 @@
 
 # TO TRY
 * Use piwigo press extension in wordpress and add shortcode with credentials (https://piwigo.org/forum/viewtopic.php?id=21335)
+* piwigopress source: https://github.com/norbusan/piwigopress
