@@ -3,3 +3,7 @@
 * Dans wordpress ajouter et activer extension passwords bcrypt, logout/login
 * Dans wordpress ajouter un utilisateur invité
 * dans piwigo, ajouter local/config/config.inc.php  pour utiliser la table externe (https://fr.piwigo.org/forum/viewtopic.php?pid=227171)
+* WordPress extension Piwigo Media 
+  * pwg-image - display a single image: [pwg-image site="http://..." id="IMAGE_ID"]
+  * pwg-category - display any number of images from a category: [pwg-category site="http://..." id="CATEGORY_ID" images="NUMBER_OF_IMAGES_TO_DISPLAY" page="PAGE_INDEX"]
+  * pwg-gallery - display Piwigo categories as inline galleries: [pwg-gallery site="http://..." id="CATEGORY_ID" images="NUMBER_OF_IMAGES_TO_DISPLAY" page="PAGE_INDEX" height="GALLERY_HEIGHT"]
