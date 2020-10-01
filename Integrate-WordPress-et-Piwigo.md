@@ -10,4 +10,7 @@
 
 # TO TRY
 * Use piwigo press extension in wordpress and add shortcode with credentials (https://piwigo.org/forum/viewtopic.php?id=21335)
+  * cet article utilises piwigoPress 2.22, on est a 2.32
+  * Créer un shortcode assez facile
+  * WP std auth request: https://stackoverflow.com/questions/33990046/wp-remote-get-not-passing-authentication
 * piwigopress source: https://github.com/norbusan/piwigopress
