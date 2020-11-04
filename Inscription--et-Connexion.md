@@ -56,3 +56,11 @@ Lors de vos visites suivantes, entrez votre Identifiant et votre Mot de passe da
 ## OU
 Appuyez sur le bouton _Utiliser compte **Facebook**_
 
+A la première visite, la page de profil sera affichée, elle ressemble à ceci:
+![image](https://user-images.githubusercontent.com/29583050/98067989-ceae8100-1e28-11eb-996f-23383f4ca191.png)
+
+Pour aller au site, mettre la souris sur l'endoit en haut à gauche ou ca dit "Arthur Couture et Marie-Adélie Beaudoin"
+
+En dessous un autre bouton apparaîtra qui dit "Aller sur le site", appuyer dessus.
+
+Vous verrez alors les article publiés récemment.
