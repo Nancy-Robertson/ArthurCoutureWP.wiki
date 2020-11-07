@@ -6,6 +6,8 @@ Les 2 champs requis sont le Nom (tout en haut de la page) et la date de _Naissan
 
 Les champs pour _Mère_, _Père_ et _Conjoint_ offrent des menus déroulants, il faut donc que la personne ait déjà été ajoutée à l'arbre pour y être présente.
 
+## Problèmes
+Si vous ne trouvez pas une personne dans la liste des pères ou des mères, c'est peut-être que le sexe de la personne n'est pas indiqué
 
 # Groupes familiaux:
 Sélectionner Couture pour que le nouveau membre apparaisse dans l'arbre
