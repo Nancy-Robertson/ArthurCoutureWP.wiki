@@ -1,4 +1,4 @@
-* Installer chacune des applications independamment
+* Installer word press et piwigo séparément
 * Dans la base de données de piwigo, créer un view sur la table des usagers de wordpress  (https://stackoverflow.com/questions/10694601/creating-view-across-different-databases)
 ```
 CREATE VIEW `droica0_piwi655`.`wpac_users_view` AS SELECT * FROM `droica0_wpac`.`wprxac_users`;
