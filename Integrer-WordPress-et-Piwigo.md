@@ -1,11 +1,17 @@
-* Installer word press et piwigo séparément
+* Installer WordPress et piwigo séparément
+## Dans Piwigo
+* installer et activer le plugin community  (https://piwigo.wordpress.com/tag/user-upload/)
+* sélectionner Francais Québec comme langue par defaut
+## Dans phpMyAdmin
 * Dans la base de données de piwigo, créer un view sur la table des usagers de wordpress  (https://stackoverflow.com/questions/10694601/creating-view-across-different-databases)
 ```
 CREATE VIEW `droica0_piwi655`.`wpac_users_view` AS SELECT * FROM `droica0_wpac`.`wprxac_users`;
 ```
+## Dans WordPress
 * Dans wordpress ajouter et activer extension passwords bcrypt, logout/login
 * Dans wordpress ajouter un utilisateur invité (son nom importe peu, on utilisera son ID)
-* dans piwigo, ajouter local/config/config.inc.php  pour utiliser la table externe (https://fr.piwigo.org/forum/viewtopic.php?pid=227171)
+## Dans FileManager
+* Aller aux fichiers installés pour piwigo, ajouter local/config/config.inc.php  pour utiliser la table externe (https://fr.piwigo.org/forum/viewtopic.php?pid=227171)
 ```
 <?php
 /* Dans cette fenêtre, configurer votre galerie Piwigo. */
