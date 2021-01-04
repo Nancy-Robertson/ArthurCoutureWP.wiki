@@ -4,7 +4,7 @@
 CREATE VIEW `droica0_piwi655`.`wpac_users_view` AS SELECT * FROM `droica0_wpac`.`wprxac_users`;
 ```
 * Dans wordpress ajouter et activer extension passwords bcrypt, logout/login
-* Dans wordpress ajouter un utilisateur invité
+* Dans wordpress ajouter un utilisateur invité (son nom importe peu, on utilisera son ID)
 * dans piwigo, ajouter local/config/config.inc.php  pour utiliser la table externe (https://fr.piwigo.org/forum/viewtopic.php?pid=227171)
 ```
 <?php
