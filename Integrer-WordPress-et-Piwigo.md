@@ -38,7 +38,10 @@ $conf['default_user_id'] = 52;
 
 ?>
 ```
-* WordPress extension Piwigo Media 
+## Piwigo : Ajouter des photos
+* sous menu `Explorer`
+
+## Pour Utiliser WordPress extension Piwigo Media 
   * pwg-image - display a single image: [pwg-image site="http://..." id="IMAGE_ID"]
   * pwg-category - display any number of images from a category: [pwg-category site="http://..." id="CATEGORY_ID" images="NUMBER_OF_IMAGES_TO_DISPLAY" page="PAGE_INDEX"]
   * pwg-gallery - display Piwigo categories as inline galleries: [pwg-gallery site="http://..." id="CATEGORY_ID" images="NUMBER_OF_IMAGES_TO_DISPLAY" page="PAGE_INDEX" height="GALLERY_HEIGHT"]
