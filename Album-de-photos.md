@@ -24,6 +24,14 @@
 
 Les images contenant ce mot dans le nom du fichier, le Titre, l'Auteur, la Description ou les mots clés seront présentées
 
+# Retourner aux Articles du site principal
+* Sous le menu Links / Articles
+
 # Effacer vos photos
 * Menu Explorer / Edit Photos
 ![image](https://user-images.githubusercontent.com/29583050/103693332-1e174780-4f67-11eb-9166-290a87a9bcba.png)
+
+# Changer la langue de l'interface
+* Appuyez sur le drapeau dans le coin supérieur droit
+![image](https://user-images.githubusercontent.com/29583050/103694345-d7c2e800-4f68-11eb-873e-de0b68424107.png)
+
