@@ -9,7 +9,10 @@ CREATE VIEW `droica0_piwi655`.`wpac_users_view` AS SELECT * FROM `droica0_wpac`.
 ```
 ## Dans WordPress
 * Dans wordpress ajouter et activer extension passwords bcrypt, logout/login
-* Dans wordpress ajouter un utilisateur invité (son nom importe peu, on utilisera son ID)
+* Dans wordpress ajouter un utilisateur invité 
+  * son nom importe peu disons: guest_piwigo
+  * on utilisera son ID: 56 pour `$conf['guest_id']` de config.inc.php
+
 ## Dans FileManager
 * Aller aux fichiers installés pour piwigo, ajouter local/config/config.inc.php  pour utiliser la table externe (https://fr.piwigo.org/forum/viewtopic.php?pid=227171)
 ```
@@ -30,7 +33,7 @@ $conf['user_fields'] = array(
       );
 
 // Défini le compte Invité
-$conf['guest_id'] = 52;      
+$conf['guest_id'] = 56;      
 // Défini le compte Webmaster
 $conf['webmaster_id'] = 1;
 // Modèle pour la création d'un compte
