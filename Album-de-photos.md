@@ -7,3 +7,8 @@
 
 # Ajouter des photos
 * Menu Explorer / Ajoutez des photos
+![image](https://user-images.githubusercontent.com/29583050/103692886-73068e00-4f66-11eb-86d2-62aa357d0910.png)
+
+# Chercher
+Ecrivez un mot dans la barre de recherche et appuyez sur <Enter>
+![image](https://user-images.githubusercontent.com/29583050/103692952-8d406c00-4f66-11eb-9f0d-a9b27d35be1c.png)
