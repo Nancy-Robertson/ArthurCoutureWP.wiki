@@ -39,6 +39,20 @@ $conf['webmaster_id'] = 1;
 // Modèle pour la création d'un compte
 $conf['default_user_id'] = 52;
 
+// Nouveaux albums seront prives
+$conf['newcat_default_status'] = 'private';
+
+// Default behaviour when a new album is created: should the new album inherit the group/user
+// permissions from its parent? Note that config is only used for Ftp synchro,
+// and if that option is not explicitly transmit when the album is created.
+// Pour que les albums crées avec le Community plugin aient
+// les bonnes permission de groupe
+// Ref: https://piwigo.org/forum/viewtopic.php?id=24946&fbclid=IwAR0CdDD2UrzvR7mZ8MAWLMydCgsgrgstR_dt83vnbPgJTv9xZVd9NmFvNRI
+$conf['inheritance_by_default'] = true;
+
+// TODO https://github.com/Piwigo/Piwigo/issues/937
+// Pour que l'on puisse assigner par defaut la permission au groupe Tous 
+// de voir les nouveaux albums
 ?>
 ```
 ## Piwigo : Ajouter des photos
