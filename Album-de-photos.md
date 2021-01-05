@@ -1,3 +1,7 @@
+Dans le menu du site principal WordPress choisir `ALBUMS`
+![image](https://user-images.githubusercontent.com/29583050/103695317-55d3be80-4f6a-11eb-9c7a-31b0633a0ffd.png)
+
+
 * Connexion/Login avec le `Nom d'utilisateur` de WordPress (pas le email)
   * Pour trouver le `Nom d'utilisateur` dans WordPress regardez en haut à droite et laissez la souris quelques secondes sur votre nom
 
