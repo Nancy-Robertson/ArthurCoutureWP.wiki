@@ -1,4 +1,4 @@
 * Connexion/Login avec le `Nom d'utilisateur` de WordPress (pas le email)
-* Pour trouver le `Nom d'utilisateur` dans WordPress regardez en haut à droite et laissez la souris quelques secondes sur votre nom
+  * Pour trouver le `Nom d'utilisateur` dans WordPress regardez en haut à droite et laissez la souris quelques secondes sur votre nom
 
 ![image](https://user-images.githubusercontent.com/29583050/103584594-a0443500-4eaf-11eb-96a2-0fc9f8b4445d.png)
