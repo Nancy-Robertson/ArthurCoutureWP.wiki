@@ -8,11 +8,21 @@
 # Ajouter des photos
 * Menu Explorer / Ajoutez des photos
 ![image](https://user-images.githubusercontent.com/29583050/103692886-73068e00-4f66-11eb-86d2-62aa357d0910.png)
+* Sélectionner l'Album (parfois appelé catégorie)
+![image](https://user-images.githubusercontent.com/29583050/103693575-82d2a200-4f67-11eb-878b-a8faf35ffa74.png)
+* Appuyez sur `Définir les propriétés de la photo`
+
+![image](https://user-images.githubusercontent.com/29583050/103693765-ccbb8800-4f67-11eb-8587-dfa44190aa3e.png)
+* Appuyez sur `Ajouter des photos`
+  * sélectionnez les photos de votre appareil dans le dialogue présenté
+* Appuyez sur `Démarrer le transfert`
 
 # Chercher
 * Ecrivez un mot dans la barre de recherche
 * appuyez sur <Enter>
 ![image](https://user-images.githubusercontent.com/29583050/103692952-8d406c00-4f66-11eb-9f0d-a9b27d35be1c.png)
+
+Les images contenant ce mot dans le nom du fichier, le Titre, l'Auteur, la Description ou les mots clés seront présentées
 
 # Effacer vos photos
 * Menu Explorer / Edit Photos
