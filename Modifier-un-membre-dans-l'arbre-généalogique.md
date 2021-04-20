@@ -10,5 +10,6 @@ Sur la page du membre, cliquez dans le menu en haut sur l'item "modifier le memb
 
 ![image](https://user-images.githubusercontent.com/29583050/115324557-16fff800-a158-11eb-99b6-59d3af199edf.png)
 
+Noter que si le nom du membre est mal orthographié, il y a 2 endroits à modifier... Le nom du membre est tout en haut car il sert de titre à l'article sur ce membre.  Juste en dessous, il y a aussi le permalien avec un bouton pour le Modifier.  Le permalien ne peut pas contenir de caractères accentués ni d'espaces.  Si vous en ajoutez, ceux-ci seront transformés à l'appui du bouton OK.
 Faire les modifications puis appuyez sur le bouton "Mettre à jour"
 
