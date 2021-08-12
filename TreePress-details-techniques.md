@@ -28,5 +28,6 @@ WHERE `meta_key` = 'born' AND wprxac_posts.id = wprxac_postmeta.post_id
   * `foreach ($result as $row) {`
     * `echo "<tr><td>" . $row->col1 . "</td><td>" . $row->col2 . "</td><td>" . $row->col3 . "</tr>";`
   * `}`
+  * Remplacé plugin par: Shortcodes Blocks Creator Ultimate qui permets de passer des paramètres
 
 
