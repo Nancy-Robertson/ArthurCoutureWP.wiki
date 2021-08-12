@@ -22,3 +22,11 @@ WHERE `meta_key` = 'born' AND wprxac_posts.id = wprxac_postmeta.post_id
 
 # Displaying results
 * Tutorial at: https://www.youtube.com/watch?v=1LwWa0li09c
+  * Plugin: Insert PHP Code Snippet
+  * `global $wpdb;`
+  * `$result = $wpdb->get_results( "SELECT ...");`
+  * `foreach ($result as $row) {`
+    * `echo "<tr><td>" . $row->col1 . "</td><td>" . $row->col2 . "</td><td>" . $row->col3 . "</tr>";`
+  * `}`
+
+
