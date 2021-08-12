@@ -1,4 +1,4 @@
-* Les membres de l'arbre sont représentés par un WP custom post type: member
+* Les membres de l'arbre sont représentés par un WP custom post type: member [Ref on WP custom post types](https://kinsta.com/blog/wordpress-custom-post-types/)
 * La date de naissance dans la table postmeta
 
 ## Liste des anniversaires de naissance
