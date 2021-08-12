@@ -19,3 +19,6 @@ WHERE `meta_key` = 'born' AND wprxac_posts.id = wprxac_postmeta.post_id
 * chart
 * died
 * address
+
+# Displaying results
+* Tutorial at: https://www.youtube.com/watch?v=1LwWa0li09c
