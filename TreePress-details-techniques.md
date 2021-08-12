@@ -1,0 +1,21 @@
+* Les membres de l'arbre sont représentés par un WP custom post type: member
+* La date de naissance dans la table postmeta
+
+## Liste des anniversaires de naissance
+```
+SELECT post_id, post_title, meta_value 
+FROM `wprxac_postmeta`,`wprxac_posts` 
+WHERE `meta_key` = 'born' AND wprxac_posts.id = wprxac_postmeta.post_id
+```
+
+### Treepress meta_key list observed on 2021-08-12:
+* born
+* spouse
+* gender
+* mother
+* father
+* more_fact_value
+* more_fact_label
+* chart
+* died
+* address
