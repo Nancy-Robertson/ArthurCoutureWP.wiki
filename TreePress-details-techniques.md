@@ -30,4 +30,26 @@ WHERE `meta_key` = 'born' AND wprxac_posts.id = wprxac_postmeta.post_id
   * `}`
   * Remplacé plugin par: Shortcodes Blocks Creator Ultimate qui permets de passer des paramètres
 
+## Anniversaires de Naissances
+```
+SELECT * FROM ( 
+( 
+    SELECT LPAD(DAY(meta_value), 2, '0') AS jour, post_title AS name, meta_value AS date, MONTH(meta_value) AS mois, 'arbre' as origin 
+    FROM wprxac_postmeta, wprxac_posts 
+    WHERE meta_key = 'born' AND wprxac_posts.id = wprxac_postmeta.post_id ) 
+UNION 
+( 
+    SELECT LPAD(DAY(DATE), 2, '0') AS jour, name, date, MONTH(date) AS mois, 'widget' AS origin 
+    FROM wprxac_birthdays t1 LEFT JOIN wprxac_posts t2 ON t2.post_title = t1.name 
+    WHERE t2.post_title IS NULL ) 
+) AS t WHERE mois = $atts[mois]
+ORDER by jour
+```
 
+## Anniversaires de Décès
+```
+SELECT post_id, post_title, meta_value, LPAD(DAY(meta_value),2,'0') as jour 
+FROM wprxac_postmeta,wprxac_posts 
+WHERE meta_key = 'died' AND wprxac_posts.id = wprxac_postmeta.post_id AND month(meta_value) = " . $atts[mois] . " 
+ORDER by jour
+```
