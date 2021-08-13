@@ -53,3 +53,7 @@ FROM wprxac_postmeta,wprxac_posts
 WHERE meta_key = 'died' AND wprxac_posts.id = wprxac_postmeta.post_id AND month(meta_value) = " . $atts[mois] . " 
 ORDER by jour
 ```
+# Gallery add-on
+![image](https://user-images.githubusercontent.com/29583050/129374732-f97e6555-a604-4440-bc0a-3cec36c1ef6e.png)
+![image](https://user-images.githubusercontent.com/29583050/129374822-17d50341-56db-4612-b3e1-bd597be55179.png)
+![image](https://user-images.githubusercontent.com/29583050/129375222-f21dae69-0a21-4918-b635-b4ef86e7574a.png)
