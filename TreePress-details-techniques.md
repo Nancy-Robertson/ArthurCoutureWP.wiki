@@ -118,6 +118,7 @@ function birthdays_widget_check_for_birthdays_treepress($results, $all, $admin_t
     return $results;
 }
 ```
+```
 if (!function_exists('nancy_write_log')) {
 
     function nancy_write_log($log) {
