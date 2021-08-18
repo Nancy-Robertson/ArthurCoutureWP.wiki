@@ -57,3 +57,79 @@ ORDER by jour
 ![image](https://user-images.githubusercontent.com/29583050/129374732-f97e6555-a604-4440-bc0a-3cec36c1ef6e.png)
 ![image](https://user-images.githubusercontent.com/29583050/129374822-17d50341-56db-4612-b3e1-bd597be55179.png)
 ![image](https://user-images.githubusercontent.com/29583050/129375222-f21dae69-0a21-4918-b635-b4ef86e7574a.png)
+
+# Integration avec Birthday widget
+## Le code de birthday widget est ici: https://github.com/wp-plugins/birthdays-widget
+## Ajout dans fichier: birthdays-widget-ajax-callback.php
+```
+function birthdays_widget_check_for_birthdays( $all = false, $admin_table = false ) {
+[...]
+    $results = birthdays_widget_check_for_birthdays_treepress($results, $all, $admin_table);
+
+    return $results;
+}
+```
+```
+function birthdays_widget_check_for_birthdays_treepress($results, $all, $admin_table) {
+    global $wpdb, $plugin_errors;
+
+    $table_name = $wpdb->prefix . "postmeta";
+    $table2_name = $wpdb->prefix . "posts";
+	$field_date_name = "meta_value";
+	$fields = "post_id, post_title as name, $field_date_name as date, LPAD(DAY(meta_value),2,'0') as jour";
+	$condition = "meta_key = 'born' AND id = post_id";
+    if ( $all ) {
+        $query = "SELECT * FROM $table_name ORDER BY DATE_FORMAT(date, '%m-%d');";
+		$query = "SELECT $fields FROM $table_name, $table2_name WHERE $condition ORDER BY DATE_FORMAT($field_date_name, '%m-%d');";
+        $results_treepress = $wpdb->get_results( $query );
+    } else {
+        $query = "SELECT $fields FROM $table_name, $table2_name WHERE $condition AND $field_date_name LIKE '%%%s' ;";
+        $results_treepress = $wpdb->get_results( $wpdb->prepare( $query, date_i18n( '-m-d' ) ) );
+    }
+    nancy_write_log("birthdays_widget_check_for_birthdays_treepress");
+    nancy_write_log("Query: $query");
+    nancy_write_log("First Result: ");
+    nancy_write_log($results_treepress[0]);
+
+
+    foreach ( $results_treepress as $key => $row ) {
+        $tmp_user = new stdClass();
+		$tmp_user->name = $row->name;
+		$tmp_user->date = $row->date;
+		if (!$admin_table) { 
+		    // admin_table displays lists of birthdays
+		    // in admin interface
+		    // Otherwise, for widget use, convert date to integer timestamp
+		    $tmp_date = date_create_from_format( 'Y-m-d', $row->date );
+		    if ($tmp_date) {
+		        $tmp_user->date = $tmp_date->getTimestamp() ;
+		    } else {
+		        $tmp_user->date = 0;
+		    }
+		}
+		$tmp_user->url = get_permalink( $row->post_id );
+        $tmp_user->image = get_the_post_thumbnail_url ($row->post_id );
+        $tmp_user->email = '';
+        $tmp_user->id = ''; // $row->post_id;
+        if (strpos($row->name, 'Annette') !== false) nancy_write_log($tmp_user);
+		array_push( $results, $tmp_user );
+	}
+
+    return $results;
+}
+```
+if (!function_exists('nancy_write_log')) {
+
+    function nancy_write_log($log) {
+        if (true === WP_DEBUG) {
+            if (is_array($log) || is_object($log)) {
+                error_log(print_r($log, true));
+            } else {
+                error_log($log);
+            }
+        }
+    }
+
+}
+```
+## TODO : Créer une option dans Birthday widget pour desactiver l'intégration TreePress et soumettre un Pull Request
