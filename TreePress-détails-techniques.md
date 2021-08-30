@@ -138,3 +138,14 @@ if (!function_exists('nancy_write_log')) {
 # Force Login Bypass
 https://www.linkedin.com/pulse/new-features-force-login-50-kevin-vess
 Voir wp-includes/functions.php function my_forcelogin_bypass
+
+# Membre et groupes familiaux
+```
+Couture = 2
+Marmet = 5
+Robertson = 6
+
+Table _term_relationships
+object_id = post_id
+term_taxonomy_id = groupe
+```
