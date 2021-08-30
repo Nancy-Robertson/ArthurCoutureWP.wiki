@@ -134,3 +134,7 @@ if (!function_exists('nancy_write_log')) {
 }
 ```
 ## TODO : Créer une option dans Birthday widget pour desactiver l'intégration TreePress et soumettre un Pull Request
+
+# Force Login Bypass
+https://www.linkedin.com/pulse/new-features-force-login-50-kevin-vess
+Voir wp-includes/functions.php function my_forcelogin_bypass
