@@ -149,3 +149,5 @@ Table _term_relationships
 object_id = post_id
 term_taxonomy_id = groupe
 ```
+## TODO
+* choisir les anniversaires d'un groupe en particlier ou tous les groupes
