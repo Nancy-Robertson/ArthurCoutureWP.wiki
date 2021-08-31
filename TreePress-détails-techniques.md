@@ -151,4 +151,14 @@ term_taxonomy_id = groupe
 ```
 ## TODO
 * choisir les anniversaires d'un groupe en particlier 
+```
+SELECT post_id, post_title, meta_value, LPAD(DAY(meta_value),2,'0') as jour 
+FROM wprxac_postmeta,wprxac_posts, wprxac_term_relationships 
+WHERE meta_key = 'born' 
+	AND wprxac_posts.id = wprxac_postmeta.post_id 
+    AND object_id = post_id
+    AND month(meta_value) = "12" 
+    AND term_taxonomy_id = "2"
+ORDER by jour
+```
 * Quand tous les groupes, ajouter les groupes entre parenthèses
