@@ -149,7 +149,6 @@ Table _term_relationships
 object_id = post_id
 term_taxonomy_id = groupe
 ```
-## TODO
 * choisir les anniversaires d'un groupe en particlier 
 ```
 SELECT post_id, post_title, meta_value, LPAD(DAY(meta_value),2,'0') as jour 
@@ -161,4 +160,45 @@ WHERE meta_key = 'born'
     AND term_taxonomy_id = "2"
 ORDER by jour
 ```
+## TODO
 * Quand tous les groupes, ajouter les groupes entre parenthèses
+
+# Shortcodes
+```
+<!-- Available PHP variables: -->
+<!-- $content:			content of the shortcode (if configured so) -->
+<!-- $atts:				array of attributes of the shortcode (if any) -->
+<!-- $resources_url:	url of the shortcode resources dir -->
+
+<?php
+
+global $wpdb;
+if (!isset($atts['meta_key'])) $atts['meta_key'] = 'died';
+if (!isset($atts['family'])) $atts['family'] = '2';
+$result = $wpdb->get_results( "SELECT post_id, post_title, meta_value, LPAD(DAY(meta_value),2,'0') as jour FROM wprxac_postmeta,wprxac_posts, wprxac_term_relationships  WHERE meta_key = '" . $atts['meta_key'] . "' AND wprxac_posts.id = wprxac_postmeta.post_id AND object_id = post_id AND month(meta_value) = " . $atts['mois'] . " AND term_taxonomy_id = " . $atts['family'] . " ORDER by jour");
+
+
+echo "<body>";
+
+// echo "$atts[mois]";
+if ($result) {
+	switch ( $atts['meta_key']) {
+		case 'died' : 
+			echo "<h3>Décès</h3>";
+			break;
+		case 'marriage' :
+			echo "<h3>Mariage</h3>";
+			break;
+	}
+		
+}
+echo "<div><table>";
+foreach ($result as $row) {
+	echo "<tr><td>" . $row->jour . '</td><td><a href="' .  get_permalink( $row->post_id ). '">' . $row->post_title . "</a></td>";
+//        echo "<td>" . $row->meta_value ;
+        echo "</tr>";
+}
+echo "</table></div>";
+
+?>
+```
