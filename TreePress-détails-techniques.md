@@ -164,6 +164,7 @@ ORDER by jour
 * Quand tous les groupes, ajouter les groupes entre parenthèses
 
 # Shortcodes
+## aniversairesdeces
 ```
 <!-- Available PHP variables: -->
 <!-- $content:			content of the shortcode (if configured so) -->
@@ -196,6 +197,38 @@ echo "<div><table>";
 foreach ($result as $row) {
 	echo "<tr><td>" . $row->jour . '</td><td><a href="' .  get_permalink( $row->post_id ). '">' . $row->post_title . "</a></td>";
 //        echo "<td>" . $row->meta_value ;
+        echo "</tr>";
+}
+echo "</table></div>";
+
+?>
+```
+## anniversaireswidget
+```
+<!-- Available PHP variables: -->
+<!-- $content:			content of the shortcode (if configured so) -->
+<!-- $atts:				array of attributes of the shortcode (if any) -->
+<!-- $resources_url:	url of the shortcode resources dir -->
+
+<?php
+
+global $wpdb;
+if (!isset($atts['family'])) $atts['family'] = '2';
+$result = $wpdb->get_results( "SELECT * FROM ( ( SELECT LPAD(DAY(meta_value), 2, '0') AS jour, post_title AS name, meta_value AS date, MONTH(meta_value) AS mois, 'arbre' as origin, post_id, term_taxonomy_id as family FROM wprxac_postmeta, wprxac_posts, wprxac_term_relationships  WHERE meta_key = 'born' AND wprxac_posts.id = wprxac_postmeta.post_id AND object_id = post_id ) UNION ( SELECT LPAD(DAY(DATE), 2, '0') AS jour, name, date, MONTH(date) AS mois, 'widget' AS origin, '' as post_id, '2' as family FROM wprxac_birthdays t1 LEFT JOIN wprxac_posts t2 ON t2.post_title = t1.name WHERE t2.post_title IS NULL ) ) AS t WHERE mois = " . $atts['mois'] . " AND family = " . $atts['family'] . " ORDER by jour");
+
+
+echo "<body>";
+
+// echo "$atts[mois]";
+echo "<h3>Naissance</h3>";
+echo "<div><table>";
+foreach ($result as $row) {
+	echo "<tr><td>" . $row->jour . "</td><td>" ;
+	if ($row->post_id != '') echo '<a href="' . get_permalink($row->post_id) . '">';
+	echo $row->name ;
+	if ($row->post_id != '') echo '</a>';
+	echo "</td>";
+//        echo "<td>" . $row->date ;
         echo "</tr>";
 }
 echo "</table></div>";
