@@ -39,7 +39,7 @@ Dire que Jean-Paul Dumont est le conjoint de Yvonne Couture n'assigne pas automa
 ### Arbre minuscule
 Quand l'arbre rétrécit à seulement quelques membres, c'est généralement qu'un nouveau membre a été ajouté sans date de naissance
 
-### Membre manquand dans l'arbre
+### Membre manquant dans l'arbre
 Vérifier qu'il fait partie du groupe familial *Couture*
 
 ### Date de mariage?
